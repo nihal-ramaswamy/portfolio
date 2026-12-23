@@ -127,7 +127,7 @@ footer .go{margin-top:1.4rem}
   .hello p{margin-left:0}
   .pan{position:static;order:2;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
   .pan::-webkit-scrollbar{display:none}
-  .room{width:auto;height:min(56svh,40rem);aspect-ratio:16/9}
+  .room{width:auto;min-width:100%;height:min(56svh,40rem);aspect-ratio:16/9}
   .swipe{display:block;order:1;padding:0 1.25rem .8rem;color:#fff6dc;font-weight:700}
 }
 @media (max-width:820px){
